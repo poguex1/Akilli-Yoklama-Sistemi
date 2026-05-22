@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Yoklama Terminali
+Exec=python3 /home/raspberrypi/yoklama_makinesi/yoklama_sistemi.py
+Type=Application
+Terminal=true
+Icon=utilities-terminal

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Ogrenci Sil
+Exec=lxterminal -e "python3 ogrenci_sil.py"
+Icon=utilities-terminal
+Type=Application
+Terminal=true

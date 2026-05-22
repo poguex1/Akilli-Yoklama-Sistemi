@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Ogrenci Kayit
+Comment=Ogrenci Kayit Uygulamasını Baslat
+Exec=lxterminal -e "python3 /home/raspberrypi/yoklama_makinesi/ogrenci_kayit.py"
+Icon=utilities-terminal
+Terminal=false
+Type=Application
+Categories=Application;
